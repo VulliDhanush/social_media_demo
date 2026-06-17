@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "6j2dn929y",
+    "id": "toi4ezu27",
+    "createdAt": "2026-06-04T07:04:29.836Z",
+    "postId": "8tbb04qgc",
+    "userId": "k7jt4oytd",
+    "username": "dhanush",
+    "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "content": "Absolutely stunning! The blur effect and the HSL-tailored border stroke look top-notch."
+  },
+  {
+    "_id": "plvu7buox",
+    "id": "8952tb9xh",
+    "createdAt": "2026-06-04T07:04:29.837Z",
+    "postId": "8tbb04qgc",
+    "userId": "u7j7bf5pz",
+    "username": "arjun_codes",
+    "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "content": "Looks awesome Priya. Let us implement this design in the frontend today."
+  },
+  {
+    "_id": "drmfuoc24",
+    "id": "q4vb2mgod",
+    "createdAt": "2026-06-04T07:04:29.839Z",
+    "postId": "2tmbanzrz",
+    "userId": "k7jt4oytd",
+    "username": "dhanush",
+    "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "content": "Agreed. Using a pub/sub layer prevents locking socket states to a single Node instance."
+  },
+  {
+    "_id": "i4en3zop8",
+    "id": "kmcbu4yn3",
+    "createdAt": "2026-06-04T07:04:29.840Z",
+    "postId": "2tmbanzrz",
+    "userId": "zwr24pb4z",
+    "username": "priya_design",
+    "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "content": "Can you show me how Redis caching keeps track of online user sets?"
+  },
+  {
+    "_id": "tth4a8zir",
+    "id": "bcdeqvxly",
+    "createdAt": "2026-06-04T07:04:29.841Z",
+    "postId": "fu97m49xm",
+    "userId": "zwr24pb4z",
+    "username": "priya_design",
+    "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "content": "Excited! Let me know when the backend routes are deployed."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "1qte4kpbh",
+    "id": "8tbb04qgc",
+    "createdAt": "2026-06-04T07:04:29.811Z",
+    "userId": "zwr24pb4z",
+    "username": "priya_design",
+    "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "content": "Just designed this beautiful Glassmorphic dashboard mockup! What do you guys think? ✨🎨 #design #glassmorphism #uiux",
+    "mediaUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
+    "likes": [
+      "k7jt4oytd",
+      "u7j7bf5pz"
+    ],
+    "commentsCount": 2
+  },
+  {
+    "_id": "xglkrru3n",
+    "id": "2tmbanzrz",
+    "createdAt": "2026-06-04T07:04:29.831Z",
+    "userId": "u7j7bf5pz",
+    "username": "arjun_codes",
+    "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "content": "Socket.IO + Redis makes real-time pub/sub notifications so simple. Perfect choice for scaling WebSocket servers! 🚀💻",
+    "mediaUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&auto=format&fit=crop&q=80",
+    "likes": [
+      "k7jt4oytd",
+      "zwr24pb4z",
+      "tdlaryer4"
+    ],
+    "commentsCount": 2
+  },
+  {
+    "_id": "4sr032ver",
+    "id": "fu97m49xm",
+    "createdAt": "2026-06-04T07:04:29.833Z",
+    "userId": "k7jt4oytd",
+    "username": "dhanush",
+    "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "content": "Kicking off the new sprint. We are adding Redis-backed real-time notifications to the client dashboard this week!",
+    "mediaUrl": "",
+    "likes": [
+      "zwr24pb4z",
+      "u7j7bf5pz"
+    ],
+    "commentsCount": 1
+  },
+  {
+    "_id": "4tajsmnwd",
+    "id": "8d4lg6nrz",
+    "createdAt": "2026-06-04T07:04:29.834Z",
+    "userId": "tdlaryer4",
+    "username": "kabir_qa",
+    "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+    "content": "Writing automated integration tests for real-time WebSocket messaging channels today. Code coverage looking solid.",
+    "mediaUrl": "",
+    "likes": [
+      "u7j7bf5pz"
+    ],
+    "commentsCount": 0
+  }
+]

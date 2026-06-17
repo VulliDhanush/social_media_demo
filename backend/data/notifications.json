@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "8uoiq8os2",
+    "id": "tyfz3jbih",
+    "createdAt": "2026-06-04T07:04:29.852Z",
+    "recipientId": "zwr24pb4z",
+    "senderId": "k7jt4oytd",
+    "senderName": "Dhanush Kumar",
+    "senderAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "type": "like",
+    "entityId": "8tbb04qgc",
+    "text": "liked your post.",
+    "isRead": false
+  },
+  {
+    "_id": "0l7qebb42",
+    "id": "8kozt9ngk",
+    "createdAt": "2026-06-04T07:04:29.852Z",
+    "recipientId": "zwr24pb4z",
+    "senderId": "u7j7bf5pz",
+    "senderName": "Arjun Patel",
+    "senderAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "type": "comment",
+    "entityId": "8tbb04qgc",
+    "text": "commented on your post: \"Looks awesome Priya. Let's...\"",
+    "isRead": false
+  },
+  {
+    "_id": "ckkxtssce",
+    "id": "nuoyqhv8o",
+    "createdAt": "2026-06-04T07:04:29.856Z",
+    "recipientId": "k7jt4oytd",
+    "senderId": "zwr24pb4z",
+    "senderName": "Priya Sharma",
+    "senderAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "type": "follow",
+    "entityId": "k7jt4oytd",
+    "text": "started following you.",
+    "isRead": true
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "_id": "5a4atub0d",
+    "id": "ke25z53kl",
+    "createdAt": "2026-06-04T07:04:29.844Z",
+    "senderId": "k7jt4oytd",
+    "receiverId": "zwr24pb4z",
+    "content": "Hey Priya, do you have the updated assets for the analytics dashboard?",
+    "isRead": true
+  },
+  {
+    "_id": "fxzvkw2em",
+    "id": "qiw4grsyi",
+    "createdAt": "2026-06-04T07:04:29.844Z",
+    "senderId": "zwr24pb4z",
+    "receiverId": "k7jt4oytd",
+    "content": "Yes! Just uploaded the final SVG definitions. Sending you the UI screenshot as well.",
+    "mediaUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80",
+    "isRead": true
+  },
+  {
+    "_id": "ui8wyf9v5",
+    "id": "prglv0psx",
+    "createdAt": "2026-06-04T07:04:29.846Z",
+    "senderId": "k7jt4oytd",
+    "receiverId": "zwr24pb4z",
+    "content": "Wow, that looks extremely clean. I will coordinate with Arjun to start hooking up the APIs.",
+    "isRead": false
+  },
+  {
+    "_id": "h1db74gna",
+    "id": "48728cnv0",
+    "createdAt": "2026-06-04T07:04:29.847Z",
+    "senderId": "u7j7bf5pz",
+    "receiverId": "k7jt4oytd",
+    "content": "Dhanush, the local Redis mock client is set up and logging transactions beautifully. Ready to wire the messaging channels.",
+    "isRead": true
+  },
+  {
+    "_id": "ulfeqjwz7",
+    "id": "e1j32qq90",
+    "createdAt": "2026-06-04T07:04:29.849Z",
+    "senderId": "k7jt4oytd",
+    "receiverId": "u7j7bf5pz",
+    "content": "Perfect. Let us push the chat client update by afternoon.",
+    "isRead": true
+  }
+]

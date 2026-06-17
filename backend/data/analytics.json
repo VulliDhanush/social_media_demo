@@ -1,0 +1,79 @@
+[
+  {
+    "_id": "liyzrtg13",
+    "id": "xqvigxdrd",
+    "createdAt": "2026-06-04T07:04:29.859Z",
+    "date": "2026-05-29",
+    "views": 1563,
+    "likes": 111,
+    "comments": 25,
+    "shares": 10,
+    "activeUsers": 91
+  },
+  {
+    "_id": "w9s3dyzzz",
+    "id": "3h42j2ibu",
+    "createdAt": "2026-06-04T07:04:29.859Z",
+    "date": "2026-05-30",
+    "views": 1700,
+    "likes": 144,
+    "comments": 31,
+    "shares": 14,
+    "activeUsers": 106
+  },
+  {
+    "_id": "8wlqu6nw0",
+    "id": "qwyn0suiy",
+    "createdAt": "2026-06-04T07:04:29.861Z",
+    "date": "2026-05-31",
+    "views": 1969,
+    "likes": 158,
+    "comments": 41,
+    "shares": 18,
+    "activeUsers": 116
+  },
+  {
+    "_id": "zi6rrsvlu",
+    "id": "gdaund5uv",
+    "createdAt": "2026-06-04T07:04:29.861Z",
+    "date": "2026-06-01",
+    "views": 2314,
+    "likes": 192,
+    "comments": 55,
+    "shares": 18,
+    "activeUsers": 126
+  },
+  {
+    "_id": "new3tkkq8",
+    "id": "jxpqcz1el",
+    "createdAt": "2026-06-04T07:04:29.863Z",
+    "date": "2026-06-02",
+    "views": 2485,
+    "likes": 212,
+    "comments": 62,
+    "shares": 22,
+    "activeUsers": 133
+  },
+  {
+    "_id": "t7v00r4kd",
+    "id": "pll3ok99l",
+    "createdAt": "2026-06-04T07:04:29.864Z",
+    "date": "2026-06-03",
+    "views": 2767,
+    "likes": 242,
+    "comments": 70,
+    "shares": 23,
+    "activeUsers": 145
+  },
+  {
+    "_id": "4s3rbl1n2",
+    "id": "rohrixey0",
+    "createdAt": "2026-06-04T07:04:29.865Z",
+    "date": "2026-06-04",
+    "views": 3104,
+    "likes": 261,
+    "comments": 79,
+    "shares": 29,
+    "activeUsers": 153
+  }
+]

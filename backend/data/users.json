@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "kdwg0n6l4",
+    "id": "k7jt4oytd",
+    "createdAt": "2026-06-04T07:04:29.795Z",
+    "username": "dhanush",
+    "name": "Dhanush Kumar",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "banner": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+    "bio": "Product Manager | Building high-performance workspaces and social experiences.",
+    "followers": [
+      "zwr24pb4z",
+      "u7j7bf5pz"
+    ],
+    "following": [
+      "zwr24pb4z",
+      "u7j7bf5pz"
+    ],
+    "postsCount": 2,
+    "likesReceived": 12,
+    "commentsCount": 3,
+    "updatedAt": "2026-06-04T07:04:29.808Z",
+    "$push": {
+      "followers": "u7j7bf5pz"
+    }
+  },
+  {
+    "_id": "2tbm44yzx",
+    "id": "zwr24pb4z",
+    "createdAt": "2026-06-04T07:04:29.797Z",
+    "username": "priya_design",
+    "name": "Priya Sharma",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "banner": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=800&auto=format&fit=crop&q=80",
+    "bio": "UI/UX Designer | Glassmorphism fanatic | Creating beautiful digital interfaces.",
+    "followers": [
+      "k7jt4oytd",
+      "u7j7bf5pz"
+    ],
+    "following": [
+      "k7jt4oytd",
+      "u7j7bf5pz"
+    ],
+    "postsCount": 2,
+    "likesReceived": 28,
+    "commentsCount": 6,
+    "updatedAt": "2026-06-04T07:04:29.809Z",
+    "$push": {
+      "followers": "u7j7bf5pz"
+    }
+  },
+  {
+    "_id": "3dynv76wz",
+    "id": "u7j7bf5pz",
+    "createdAt": "2026-06-04T07:04:29.799Z",
+    "username": "arjun_codes",
+    "name": "Arjun Patel",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "banner": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+    "bio": "Lead Developer | MERN Stack | Loving React 19, Socket.IO and Redis Pub/Sub!",
+    "followers": [
+      "k7jt4oytd",
+      "zwr24pb4z"
+    ],
+    "following": [
+      "k7jt4oytd",
+      "zwr24pb4z"
+    ],
+    "postsCount": 1,
+    "likesReceived": 15,
+    "commentsCount": 4,
+    "updatedAt": "2026-06-04T07:04:29.807Z",
+    "$push": {
+      "followers": "zwr24pb4z"
+    }
+  },
+  {
+    "_id": "bxbpvlfux",
+    "id": "tdlaryer4",
+    "createdAt": "2026-06-04T07:04:29.800Z",
+    "username": "kabir_qa",
+    "name": "Kabir Mehta",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+    "banner": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800&auto=format&fit=crop&q=80",
+    "bio": "QA Engineer | Testing everything, breaking code, ensuring flawless user experience.",
+    "followers": [],
+    "following": [],
+    "postsCount": 1,
+    "likesReceived": 5,
+    "commentsCount": 1
+  }
+]
